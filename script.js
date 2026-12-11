@@ -1,6 +1,8 @@
 const header = document.querySelector(".header");
 const nav = document.querySelector("#navigacija");
 const toggle = document.querySelector(".menu-toggle");
+const languageMenu = document.querySelector(".language-menu");
+const languageToggle = languageMenu.querySelector("summary");
 const progress = document.querySelector(".progress");
 const heroImage = document.querySelector(".hero-image");
 const crests = [...document.querySelectorAll(".crest")].map(crest => ({
@@ -9,6 +11,7 @@ const crests = [...document.querySelectorAll(".crest")].map(crest => ({
 }));
 const motion = matchMedia("(prefers-reduced-motion: reduce)");
 const mobile = matchMedia("(max-width: 730px)");
+const compactHeader = matchMedia("(max-width: 890px)");
 
 document.documentElement.classList.add("js");
 document.documentElement.classList.toggle("motion", !motion.matches);
@@ -19,19 +22,28 @@ function setMenu(open) {
 }
 
 toggle.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+languageToggle.addEventListener("click", () => setMenu(false));
 nav.addEventListener("click", event => {
   if (event.target.closest("a")) setMenu(false);
 });
 document.addEventListener("keydown", event => {
-  if (event.key === "Escape" && nav.classList.contains("open")) {
+  if (event.key !== "Escape") return;
+  if (languageMenu.open) {
+    languageMenu.open = false;
+    languageToggle.focus();
+  } else if (nav.classList.contains("open")) {
     setMenu(false);
     toggle.focus();
   }
 });
 document.addEventListener("click", event => {
+  if (!languageMenu.contains(event.target)) languageMenu.open = false;
   if (!header.contains(event.target)) setMenu(false);
 });
-mobile.addEventListener("change", () => setMenu(false));
+languageMenu.addEventListener("focusout", event => {
+  if (!languageMenu.contains(event.relatedTarget)) languageMenu.open = false;
+});
+compactHeader.addEventListener("change", () => setMenu(false));
 
 if ("IntersectionObserver" in window) {
   const reveal = new IntersectionObserver(entries => {
