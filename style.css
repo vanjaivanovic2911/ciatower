@@ -111,6 +111,8 @@ nav a:hover::after, nav a[aria-current]::after { transform: scaleX(1); }
   inset: calc(100% + .5rem) 0 auto auto;
   z-index: 1;
   min-width: 9rem;
+  max-height: calc(100dvh - var(--header) - 1rem);
+  overflow-y: auto;
   margin: 0;
   padding: .3rem;
   list-style: none;
@@ -280,7 +282,7 @@ nav a:hover::after, nav a[aria-current]::after { transform: scaleX(1); }
   transition: background .35s;
 }
 .service:hover { background: #23372c; }
-.service h3 { font: 500 clamp(1.12rem, 2vw, 1.55rem)/1.25 var(--display); margin-bottom: .55rem; }
+.service h3 { font: 500 clamp(1.12rem, 2vw, 1.55rem)/1.25 var(--display); margin-bottom: .55rem; hyphens: auto; overflow-wrap: anywhere; }
 .service p { color: var(--muted); font-size: .91rem; }
 .service-link { display: grid; align-content: center; gap: .35rem; background: #dfbf88; color: #142117; }
 .service-link:hover { background: #f2d8aa; }

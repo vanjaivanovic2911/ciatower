@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K9XMX5M8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    document.addEventListener('click', function (event) {
+      const link = event.target.closest('a[href]');
+      if (!link) return;
+      const href = link.getAttribute('href');
+      let eventName;
+      if (href.startsWith('tel:')) eventName = 'phone_click';
+      else if (href.startsWith('mailto:')) eventName = 'email_click';
+      else if (link.classList.contains('map-link')) eventName = 'maps_click';
+      if (eventName) {
+        const section = link.closest('section');
+        gtag('event', eventName, { link_section: section ? section.id : 'other' });
+      }
+    });
+  </script>
+  <link rel="icon" type="image/png" sizes="128x128" href="../favicon.png?v=2">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111d19">
+  <meta name="description" content="CIA d.o.o. y la agencia de seguros TOWER ofrecen en Sarajevo servicios de seguros, matriculación de vehículos, intermediación empresarial y consultoría.">
+  <meta property="og:title" content="CIA &amp; TOWER | Sarajevo">
+  <meta property="og:description" content="Seguros, intermediación y consultoría. Dos empresas de confianza.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="bs_BA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:url" content="https://www.ciatower.com/es/">
+  <title>CIA &amp; TOWER | Seguros y consultoría en Sarajevo</title>
+  <link rel="canonical" href="https://www.ciatower.com/es/">
+  <link rel="alternate" hreflang="bs" href="https://www.ciatower.com/">
+  <link rel="alternate" hreflang="en" href="https://www.ciatower.com/en/">
+  <link rel="alternate" hreflang="fr" href="https://www.ciatower.com/fr/">
+  <link rel="alternate" hreflang="es" href="https://www.ciatower.com/es/">
+  <link rel="alternate" hreflang="de" href="https://www.ciatower.com/de/">
+  <link rel="alternate" hreflang="x-default" href="https://www.ciatower.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=3">
+  <script src="../script.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#sadrzaj">Ir al contenido</a>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="header">
+    <div class="nav-wrap wrap">
+      <a class="wordmark" href="#pocetna" aria-label="CIA d.o.o. y agencia TOWER, inicio">
+        <span class="wordmark-company">
+          <img class="wordmark-logo" src="../assets/cia-logo.png" width="30" height="30" alt="">
+          <span>CIA d.o.o.</span>
+        </span>
+        <span class="wordmark-company">
+          <img class="wordmark-logo" src="../assets/tower-mark.png" width="30" height="30" alt="">
+          <span>Agencia TOWER</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="menu-toggle" type="button" aria-controls="navigacija" aria-expanded="false">Menú <span aria-hidden="true"></span></button>
+        <nav id="navigacija" aria-label="Navegación principal">
+          <a href="#o-nama">Quiénes somos</a>
+          <a href="#tower">Agencia TOWER</a>
+          <a href="#cia">CIA d.o.o.</a>
+          <a class="nav-contact" href="#kontakt">Contacto <span aria-hidden="true">↗</span></a>
+        </nav>
+        <details class="language-menu">
+          <summary aria-label="Idioma (español)"><span class="language-icon" aria-hidden="true"></span> ES</summary>
+          <ul>
+            <li><a href="../" lang="bs" hreflang="bs">Bosanski</a></li>
+            <li><a href="../en/" lang="en" hreflang="en">English</a></li>
+            <li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li>
+            <li><a href="./" lang="es" hreflang="es" aria-current="page">Español</a></li>
+            <li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+    <section class="hero" id="pocetna" aria-labelledby="hero-title">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-grid wrap">
+        <div class="hero-copy">
+          <p class="eyebrow intro">Seguros · Intermediación · Consultoría</p>
+          <h1 class="intro" id="hero-title">Dos empresas.<br>Un aliado <em>de confianza.</em></h1>
+          <p class="hero-lead intro">Te ayudamos con tus seguros, los trámites de tu vehículo y tus decisiones empresariales en un solo lugar.</p>
+          <div class="actions intro">
+            <a class="button button-gold" href="#tower">Ver nuestros servicios <span aria-hidden="true">↘</span></a>
+            <a class="button button-outline" href="tel:+38761231793">Llámanos <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="showcase">
+          <div class="brand-tiles">
+            <a class="brand-tile" href="#tower" aria-label="Agencia TOWER, servicios de seguros">
+              <span class="crest"><img class="logo logo-tower" src="../assets/tower-mark.png" width="515" height="574" alt=""></span>
+            </a>
+            <a class="brand-tile" href="#cia" aria-label="CIA d.o.o., consultoría e intermediación">
+              <span class="crest"><img class="logo logo-cia" src="../assets/cia-logo.png" width="574" height="560" alt=""></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="trust">
+        <div class="wrap">
+          <span>Trámites sencillos</span>
+          <span>Atención personalizada</span>
+          <span>Apoyo de confianza</span>
+          <span>Todo en un solo lugar</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="o-nama" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div data-reveal>
+            <p class="eyebrow">Quiénes somos</p>
+            <h2 id="about-title">Soluciones que te <em>ahorran tiempo.</em></h2>
+          </div>
+          <p class="lead" data-reveal>En CIA d.o.o. y TOWER combinamos experiencia, fiabilidad y atención personalizada. Ayudamos a particulares y empresas en sus trámites administrativos, con sus seguros y en sus decisiones de negocio.</p>
+        </div>
+        <div class="values stagger">
+          <article data-reveal><h3>Claridad</h3><p>Te explicamos cada paso en un lenguaje claro.</p></article>
+          <article data-reveal><h3>Fiabilidad</h3><p>Gestionamos cada caso con cuidado y profesionalidad.</p></article>
+          <article data-reveal><h3>Atención personal</h3><p>Adaptamos las soluciones a lo que necesita cada cliente.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tower section" id="tower" aria-labelledby="tower-title">
+      <div class="wrap">
+        <div class="section-head company-head">
+          <div data-reveal>
+            <p class="eyebrow">Agencia de seguros TOWER</p>
+            <h2 id="tower-title">Protección <em>sin complicaciones.</em></h2>
+            <p class="lead">Te acompañamos en cada paso, desde la matriculación del vehículo y el seguro de tus bienes hasta la tramitación de un siniestro.</p>
+          </div>
+          <div class="company-crest">
+            <span class="crest"><img class="logo logo-tower" src="../assets/tower-mark.png" width="515" height="574" alt="Logotipo de la agencia TOWER" loading="lazy"></span>
+          </div>
+        </div>
+        <div class="services stagger">
+          <article class="service" data-reveal><h3>Matriculación de vehículos</h3><p>Completa los trámites en un solo lugar y ahorra tiempo.</p></article>
+          <article class="service" data-reveal><h3>Seguro de automóvil a todo riesgo (Kasko)</h3><p>Cobertura adaptada a tus necesidades y al uso que haces del vehículo.</p></article>
+          <article class="service" data-reveal><h3>Cobertura por colisión</h3><p>Trámites sencillos y ayuda después de una colisión.</p></article>
+          <article class="service" data-reveal><h3>Protección de la bonificación por no siniestralidad</h3><p>Conserva tu bonificación después de declarar un siniestro.</p></article>
+          <article class="service" data-reveal><h3>Inspección técnica de vehículos</h3><p>Te ayudamos durante todo el proceso de inspección.</p></article>
+          <article class="service" data-reveal><h3>Seguro médico de viaje</h3><p>Viaja con tranquilidad con una cobertura adaptada a tu itinerario.</p></article>
+          <article class="service" data-reveal><h3>Cambio de titularidad del vehículo</h3><p>Ayuda con la importación y la documentación necesaria.</p></article>
+          <article class="service" data-reveal><h3>Contratos de compraventa de vehículos</h3><p>Preparamos rápidamente el contrato para que compres o vendas tu vehículo con seguridad.</p></article>
+          <article class="service" data-reveal><h3>Seguro de bienes</h3><p>Protege tu vivienda, tu local comercial y tus bienes de valor.</p></article>
+          <article class="service" data-reveal><h3>Seguro médico complementario</h3><p>Protección adicional y mejor acceso a los servicios de salud.</p></article>
+          <article class="service" data-reveal><h3>Ayuda con la tramitación de siniestros</h3><p>Asistencia profesional desde la declaración del siniestro hasta su resolución.</p></article>
+          <a class="service service-link" href="#kontakt" data-reveal><span>¿Buscas otro servicio?</span><strong>Escríbenos <i aria-hidden="true">↗</i></strong></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="brand-transition">
+      <div class="brand-transition-panel" aria-hidden="true">
+        <img src="../assets/tower-mark.png" width="515" height="574" alt="" loading="lazy">
+      </div>
+      <section class="cia section" id="cia" aria-labelledby="cia-title">
+        <div class="wrap cia-layout">
+          <div>
+            <div data-reveal>
+              <p class="eyebrow">Consultoría e intermediación</p>
+              <h2 id="cia-title">Conectamos ideas, <em>estrategia y oportunidades.</em></h2>
+              <p class="lead">Ponemos en contacto a personas y empresas para abrir nuevas oportunidades. Te ayudamos a tomar decisiones informadas y a llevar tus planes de negocio a la práctica.</p>
+            </div>
+            <div class="cia-services stagger">
+              <article data-reveal><h3>Intermediación empresarial</h3><p>Te ponemos en contacto con socios y oportunidades que encajan con tus objetivos.</p></article>
+              <article data-reveal><h3>Consultoría estratégica</h3><p>Análisis claro, recomendaciones y un plan de acción.</p></article>
+              <article data-reveal><h3>Apoyo en la ejecución</h3><p>Te acompañamos desde la primera idea hasta la realización del proyecto.</p></article>
+            </div>
+            <a class="button button-dark" href="#kontakt" data-reveal>Hablemos de tu proyecto <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="cia-art">
+            <span class="crest"><img class="logo logo-cia" src="../assets/cia-logo.png" width="574" height="560" alt="Logotipo de CIA d.o.o. Sarajevo" loading="lazy"></span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="contact section" id="kontakt" aria-labelledby="contact-title">
+      <div class="wrap contact-layout">
+        <div data-reveal>
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contact-title">¿Tienes alguna pregunta?<br><em>Contáctanos.</em></h2>
+          <p class="lead">Cuéntanos qué necesitas. Te escuchamos y te ayudamos a encontrar el siguiente paso.</p>
+          <a class="mail" href="mailto:info@ciatower.com">info@ciatower.com <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="details" data-reveal>
+          <article><span>Dirección</span><p>Galerija Tower, 2.ª planta<br>Džavida Haverića 6<br>71000 Sarajevo</p></article>
+          <article><span>Teléfono</span><p><a href="tel:+38761231793">+387 61 231 793</a></p></article>
+          <article><span>Horario de atención</span><p>De lunes a viernes<br>09:00 – 17:00</p></article>
+          <a class="button button-gold" href="tel:+38761231793">Llámanos <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="map-card">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2877.0377321416613!2d18.3866937!3d43.8550466!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4758c926a7134dc1%3A0xf833a3d517063a02!2sAgencija%20za%20zastupanje%20u%20osiguranju%20%22TOWER%22!5e0!3m2!1ses!2sba!4v1794951415335!5m2!1ses!2sba" title="Mapa de la agencia TOWER en Galerija Tower, Sarajevo" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1" aria-hidden="true"></iframe>
+          <a class="map-link" href="https://www.google.com/maps/place/Agencija+za+zastupanje+u+osiguranju+%22TOWER%22/@43.8550466,18.3866937,17z/data=!4m6!3m5!1s0x4758c926a7134dc1:0xf833a3d517063a02!8m2!3d43.8550466!4d18.3866937!16s%2Fg%2F11nw751f7b" aria-label="Abrir la ficha de la agencia TOWER en Google Maps">
+            <span>Abrir en Google Maps <i aria-hidden="true">↗</i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <a class="wordmark" href="#pocetna" aria-label="CIA d.o.o. y agencia TOWER, inicio">
+        <span class="wordmark-company">
+          <img class="wordmark-logo" src="../assets/cia-logo.png" width="30" height="30" alt="">
+          <span>CIA d.o.o.</span>
+        </span>
+        <span class="wordmark-company">
+          <img class="wordmark-logo" src="../assets/tower-mark.png" width="30" height="30" alt="">
+          <span>Agencia TOWER</span>
+        </span>
+      </a>
+      <nav class="footer-menu" aria-label="Navegación del pie de página">
+        <a href="#o-nama">Quiénes somos</a>
+        <a href="#tower">Agencia TOWER</a>
+        <a href="#cia">CIA d.o.o.</a>
+        <a href="#kontakt">Contacto</a>
+      </nav>
+      <p>© 2026 CIA d.o.o. &amp; TOWER. Todos los derechos reservados.</p>
+      <a class="to-top" href="#pocetna">Volver arriba <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
