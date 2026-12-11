@@ -17,7 +17,17 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 12px); }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header) + 12px);
+  scrollbar-color: var(--gold) var(--forest);
+}
+
+@supports not (scrollbar-color: auto) {
+  html::-webkit-scrollbar { width: 14px; height: 14px; }
+  html::-webkit-scrollbar-track { background: var(--forest); }
+  html::-webkit-scrollbar-thumb { background: var(--gold); border: 3px solid var(--forest); border-radius: 100vw; }
+}
 body { margin: 0; background: var(--paper); color: var(--text); font: 1rem/1.65 var(--body); }
 ::selection { background: var(--gold); color: var(--deep); }
 a { color: inherit; text-decoration: none; }
